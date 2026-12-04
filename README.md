@@ -15,7 +15,7 @@ O sistema atua na área educacional (EdTech) e gerencia o ciclo de estudo por me
 
 - Usuários: cadastro, login e vínculo de propriedade sobre os baralhos criados.
 - Baralhos: criação, edição, exclusão e listagem paginada por tema ou categoria.
-- Flashcards: cadastro de pergunta (frente), resposta (verso), URL opcional de imagem, status de aprendizado e data da próxima revisão.
+- carta: cadastro de pergunta (frente), resposta (verso), URL opcional de imagem, status de aprendizado e data da próxima revisão.
 - Revisões: registro do desempenho do usuário em cada cartão (erro ou níveis de acerto) para atualizar o status e calcular a próxima revisão.
 - Consultas: listagem com paginação, filtros (categoria, baralho, status) e ordenação por data de revisão.
 
@@ -31,12 +31,9 @@ API RESTful para gerenciamento de flashcards com repetição espaçada, desenvol
 ## Tecnologias Utilizadas
 
 - **Java** + **Spring Boot**
-- **Spring Web** (API REST)
 - **Spring Data JPA / Hibernate** (ORM e Specifications)
 - **Spring Security** + **JJWT 0.12.6** (Autenticação JWT HS256 e BCrypt)
 - **Jakarta Bean Validation** (Validação de DTOs)
-- **PostgreSQL** (Persistência relacional)
-- **RFC 9457 (`ProblemDetail`)** para padronização de respostas de erro
 
 ## Arquitetura do Projeto
 
