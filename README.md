@@ -35,8 +35,6 @@ API RESTful para gerenciamento de flashcards com repetição espaçada, desenvol
 - **Spring Data JPA / Hibernate** (ORM e Specifications)
 - **Spring Security** + **JJWT 0.12.6** (Autenticação JWT HS256 e BCrypt)
 - **Jakarta Bean Validation** (Validação de DTOs)
-- **PostgreSQL** (Persistência relacional)
-- **RFC 9457 (`ProblemDetail`)** para padronização de respostas de erro
 
 ## Arquitetura do Projeto
 
